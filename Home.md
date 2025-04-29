@@ -1,1 +1,1 @@
-Welcome to the sb02-hrbank-team6 wiki!
+6팀 초급 프로젝트_HR Bank
